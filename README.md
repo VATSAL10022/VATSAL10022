@@ -1,4 +1,4 @@
-# Hi, Iam Vatsal Srivastava 
+# Hi, I am Vatsal Srivastava 
 Computer Engineering graduate (2025) based in Bengaluru, targeting **Data Analyst, Business Analyst and Data Engineering** roles. Available to join immediately.
 
 ##  Skills
