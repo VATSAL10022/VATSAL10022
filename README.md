@@ -1,33 +1,43 @@
-# Hi, I am Vatsal Srivastava 
-Computer Engineering graduate (2025) based in Bengaluru, targeting **Data Analyst, Business Analyst and Data Engineering** roles. Available to join immediately.
+# Hi, I am Vatsal Srivastava
 
-##  Skills
-- **Analysis & BI:** SQL, Excel, Power BI, Tableau
-- **Programming:** Python (NumPy, Pandas), Java, C++
-- **Databases:** MySQL, Oracle Database
-- **Tools:** Git, GitHub, VS Code, AWS
+**Data Analyst · Business Analyst · Aspiring Data Engineer**
+BTech in Computer Science (2025) · Bengaluru, India · **Open to full-time roles. Can join immediately.**
 
-##  Featured projects
-- [Fake News Detection](link): COVID-19 news classifier (NLP, scikit-learn)
-- [Project 2: Sales/Business Analysis](link): SQL + Power BI dashboard
-- [Project 3: ETL Pipeline](link): Python + MySQL data pipeline
+I turn raw data into clear answers: cleaning it with Python, querying it with SQL, and presenting it in Power BI and Tableau dashboards for decision-makers.
 
-##  Certifications
-Oracle Database Developer · Tableau Training · Python (Udemy)
+---
 
-##  Contact
-https://www.linkedin.com/in/vatsal-srivastava-a31bb821a/ · email Vatsal10022@gmail.com
-<!--
-**VATSAL10022/VATSAL10022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I am working on now
+- Building an **HR attrition analysis**: why employees leave, and what to do about it
+- Learning **data pipelines**: Python ETL into MySQL, scheduling and data-quality checks
+- Practising SQL (window functions, CTEs) every day
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Tools |
+|---|---|
+| **Analysis & BI** | SQL, Excel, Power BI, Tableau |
+| **Programming** | Python (Pandas, NumPy, scikit-learn, NLTK), Java, C++ |
+| **Databases** | MySQL, SQLite, Oracle Database |
+| **Cloud & tools** | AWS (basics), Git, GitHub, Jupyter, VS Code, Flask |
+
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Retail Sales & Customer Analysis**](https://github.com/VATSAL10022/retail-sales-customer-analysis) | Analysed 1M+ transactions (£16.6M revenue): RFM segmentation found 25% of customers drive 71% of revenue, cohort analysis showed ~20% month-1 retention, presented in a 3-page Power BI dashboard with recommendations | Python, SQL, Power BI |
+| [**Fake News Detection**](https://github.com/VATSAL10022/Fake-News-Detection-Application) | NLP classifier for unreliable news articles (98% test accuracy, F1 0.98), served as a Flask web app | Python, NLTK, scikit-learn, Flask |
+| **ETL Data Pipeline** *(in progress)* | Pulls data from a public API, cleans it and loads it into MySQL, with data-quality checks | Python, Pandas, MySQL |
+| **Exam Hall Management System** | Seat allocation and exam scheduling system | Java / SQL *(edit to match your project)* |
+
+## Experience
+**[Role] Intern, [Company]** · [Month Year – Month Year]
+- [One line on what you did, with a number if possible, e.g. "Cleaned and analysed 10k+ records in Excel/SQL to …"]
+
+## Certifications
+- Oracle Database Developer, Oracle
+- Tableau Training
+- Python, Udemy
+
+## Let's connect
+[LinkedIn](https://www.linkedin.com/in/vatsal-srivastava-a31bb821a/) · [Email](mailto:Vatsal10022@gmail.com)
