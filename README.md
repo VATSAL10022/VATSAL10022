@@ -31,8 +31,8 @@ I turn raw data into clear answers: cleaning it with Python, querying it with SQ
 | **Exam Hall Management System** | Seat allocation and exam scheduling system | Java / SQL *(edit to match your project)* |
 
 ## Experience
-**[Role] Intern, [Company]** · [Month Year – Month Year]
-- [One line on what you did, with a number if possible, e.g. "Cleaned and analysed 10k+ records in Excel/SQL to …"]
+**Data Analyst Intern, E Connect Solutions Pvt. Ltd.** · Nov 2023 – Dec 2023
+- Successfully completed a hands-on internship using Python. Collaborated with a team to develop and optimize scalable software solutions. Gained experience in Python scripting, debugging, and basic project lifecycle management. Contributed to small-scale projects, enhancing code quality and efficiency, and adhering to deadlines.
 
 ## Certifications
 - Oracle Database Developer, Oracle
